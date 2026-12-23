@@ -823,7 +823,7 @@
     .title-emblem span {
       transform: rotate(45deg);
       font-family: var(--font-jp);
-      font-size: 1.25rem;
+      font-size: 1.5rem;
       font-weight: 900;
       color: #090b16;
       line-height: 1;
@@ -5053,7 +5053,7 @@
           const deckSummary = `${activeCount}/${HIRAGANA_ROWS.length} row${activeCount === 1 ? '' : 's'} active`;
           const emblemHtml = AssetLoader.isReady('logoEmblem')
             ? `<img class="title-emblem-img" src="${AssetLoader.MANIFEST.logoEmblem}" alt="Kana Jam emblem" />`
-            : `<div class="title-emblem" aria-hidden="true"><span>あ ア</span></div>`;
+            : `<div class="title-emblem" aria-hidden="true"><span>あア</span></div>`;
           card.innerHTML = `
             <div class="modal-header">
               ${emblemHtml}
