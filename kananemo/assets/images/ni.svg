@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-ni desc-ni">
+  <title id="title-ni">Hiragana に (ni) Mnemonic Illustration</title>
+  <desc id="desc-ni">A friendly illustrated leg with a round knee cap whose outline forms に.</desc>
+
+  <defs>
+    <linearGradient id="bg-ni" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-ni)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <path d='M 118 42 C 102 104, 102 178, 120 250 L 216 250 C 228 192, 224 114, 206 42 Z' fill='#ffe2c6' stroke='#c78f69' stroke-width='3.5'/><ellipse cx='182' cy='152' rx='28' ry='38' fill='#fed7aa' stroke='#ea580c' stroke-width='2.5' stroke-dasharray='6 5'/><rect x='112' y='216' width='106' height='34' rx='8' fill='#60a5fa'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">knee!</text>
+  </g>
+
+  <!-- Hiragana に integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 26 20 C 20 44, 20 68, 27 84 C 30 80, 33 74, 36 68"/>
+      <path d="M 48 34 Q 64 32 80 34"/>
+      <path d="M 46 66 C 50 78, 66 80, 82 76"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 26 20 C 20 44, 20 68, 27 84 C 30 80, 33 74, 36 68"/>
+      <path d="M 48 34 Q 64 32 80 34"/>
+      <path d="M 46 66 C 50 78, 66 80, 82 76"/>
+    </g>
+  </g>
+</svg>

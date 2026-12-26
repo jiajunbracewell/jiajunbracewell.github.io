@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-te desc-te">
+  <title id="title-te">Hiragana て (te) Mnemonic Illustration</title>
+  <desc id="desc-te">An open friendly palm showing the curved palm crease shaped like て.</desc>
+
+  <defs>
+    <linearGradient id="bg-te" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-te)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <path d='M 114 252 L 114 166 L 94 126 C 88 112, 106 102, 116 116 L 128 138 L 128 76 C 128 62, 148 62, 148 76 L 148 122 L 154 66 C 154 52, 174 52, 174 66 L 174 122 L 184 72 C 184 58, 204 58, 204 72 L 200 128 L 214 88 C 218 76, 236 82, 232 96 L 214 166 C 210 212, 198 236, 198 252 Z' fill='#ffe2c6' stroke='#c78f69' stroke-width='3.5' stroke-linejoin='round'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">hand!</text>
+  </g>
+
+  <!-- Hiragana て integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 18 28 Q 52 24 80 22 C 56 36, 44 54, 48 68 C 52 80, 65 85, 78 84"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 18 28 Q 52 24 80 22 C 56 36, 44 54, 48 68 C 52 80, 65 85, 78 84"/>
+    </g>
+  </g>
+</svg>

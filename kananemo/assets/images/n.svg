@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-n desc-n">
+  <title id="title-n">Hiragana ん (n) Mnemonic Illustration</title>
+  <desc id="desc-n">A glowing letter n banner gently curving into the exact shape of ん.</desc>
+
+  <defs>
+    <linearGradient id="bg-n" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef2ff"/>
+      <stop offset="100%" stop-color="#fdf2f8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-n)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <circle cx='176' cy='144' r='84' fill='#e0e7ff' opacity='0.7'/><text x='176' y='204' text-anchor='middle' font-family='Plus Jakarta Sans, sans-serif' font-size='144' font-weight='800' fill='#c7d2fe'>n</text><circle cx='94' cy='90' r='7' fill='#818cf8'/><circle cx='262' cy='196' r='8' fill='#f472b6'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">n!</text>
+  </g>
+
+  <!-- Hiragana ん integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 54 16 C 42 42, 30 64, 22 82 C 34 62, 50 54, 54 62 C 58 72, 60 84, 72 82 C 80 80, 84 72, 86 62"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 54 16 C 42 42, 30 64, 22 82 C 34 62, 50 54, 54 62 C 58 72, 60 84, 72 82 C 80 80, 84 72, 86 62"/>
+    </g>
+  </g>
+</svg>

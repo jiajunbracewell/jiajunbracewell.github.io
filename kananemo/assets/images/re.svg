@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-re desc-re">
+  <title id="title-re">Hiragana れ (re) Mnemonic Illustration</title>
+  <desc id="desc-re">A playful reindeer leaping gracefully over a wooden fence post in the shape of れ.</desc>
+
+  <defs>
+    <linearGradient id="bg-re" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-re)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <path d='M 8 220 Q 180 202 352 220 L 352 272 L 8 272 Z' fill='#e0f2fe'/><rect x='120' y='92' width='24' height='148' rx='8' fill='#b45309'/><ellipse cx='212' cy='146' rx='34' ry='20' transform='rotate(-18 212 146)' fill='#d97706' opacity='0.65'/><circle cx='246' cy='122' r='14' fill='#d97706' opacity='0.75'/><circle cx='258' cy='122' r='5' fill='#ef4444'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">reindeer!</text>
+  </g>
+
+  <!-- Hiragana れ integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 32 14 L 32 86"/>
+      <path d="M 16 34 L 40 30 L 18 66 C 36 46, 62 32, 72 40 C 78 46, 70 72, 74 80 C 78 86, 84 82, 88 74"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 32 14 L 32 86"/>
+      <path d="M 16 34 L 40 30 L 18 66 C 36 46, 62 32, 72 40 C 78 46, 70 72, 74 80 C 78 86, 84 82, 88 74"/>
+    </g>
+  </g>
+</svg>

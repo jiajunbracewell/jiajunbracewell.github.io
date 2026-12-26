@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-mo desc-mo">
+  <title id="title-mo">Hiragana も (mo) Mnemonic Illustration</title>
+  <desc id="desc-mo">A fishing hook baited with two worms dangling in blue water with a curious fish forming も.</desc>
+
+  <defs>
+    <linearGradient id="bg-mo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ecfeff"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-mo)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <path d='M 8 74 Q 90 58 180 74 T 352 74 L 352 272 L 8 272 Z' fill='#bae6fd' opacity='0.65'/><ellipse cx='268' cy='196' rx='30' ry='18' fill='#fb923c' stroke='#c2410c' stroke-width='2.5'/><polygon points='296,196 322,180 322,212' fill='#fb923c' stroke='#c2410c' stroke-width='2.5'/><circle cx='254' cy='192' r='4' fill='#1f2430'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">more!</text>
+  </g>
+
+  <!-- Hiragana も integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 48 14 C 42 44, 37 68, 44 80 C 52 90, 74 84, 78 66"/>
+      <path d="M 24 38 Q 48 39 70 35"/>
+      <path d="M 22 57 Q 48 58 72 54"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 48 14 C 42 44, 37 68, 44 80 C 52 90, 74 84, 78 66"/>
+      <path d="M 24 38 Q 48 39 70 35"/>
+      <path d="M 22 57 Q 48 58 72 54"/>
+    </g>
+  </g>
+</svg>

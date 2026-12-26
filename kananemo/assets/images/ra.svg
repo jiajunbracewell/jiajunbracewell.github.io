@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-ra desc-ra">
+  <title id="title-ra">Hiragana ら (ra) Mnemonic Illustration</title>
+  <desc id="desc-ra">A cute white rabbit with perked ears and a fluffy round body forming ら.</desc>
+
+  <defs>
+    <linearGradient id="bg-ra" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fdf2f8"/>
+      <stop offset="100%" stop-color="#f0fdf4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-ra)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <ellipse cx='164' cy='82' rx='14' ry='34' transform='rotate(-18 164 82)' fill='#ffffff' stroke='#94a3b8' stroke-width='3'/><ellipse cx='192' cy='84' rx='12' ry='30' transform='rotate(14 192 84)' fill='#ffffff' stroke='#94a3b8' stroke-width='3'/><circle cx='176' cy='176' r='56' fill='#ffffff' stroke='#94a3b8' stroke-width='3'/><circle cx='114' cy='196' r='16' fill='#ffffff' stroke='#94a3b8' stroke-width='3'/><circle cx='204' cy='158' r='5' fill='#1f2430'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">rabbit!</text>
+  </g>
+
+  <!-- Hiragana ら integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 42 16 Q 54 21 64 26"/>
+      <path d="M 34 32 C 31 46, 30 56, 30 62 C 42 50, 72 46, 78 63 C 82 78, 64 88, 42 88"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 42 16 Q 54 21 64 26"/>
+      <path d="M 34 32 C 31 46, 30 56, 30 62 C 42 50, 72 46, 78 63 C 82 78, 64 88, 42 88"/>
+    </g>
+  </g>
+</svg>

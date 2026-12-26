@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-mu desc-mu">
+  <title id="title-mu">Hiragana む (mu) Mnemonic Illustration</title>
+  <desc id="desc-mu">A cheerful spotted cow in a green meadow saying Moo with its face shaped like む.</desc>
+
+  <defs>
+    <linearGradient id="bg-mu" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#fefce8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-mu)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <path d='M 8 214 Q 180 186 352 214 L 352 272 L 8 272 Z' fill='#86efac' opacity='0.75'/><ellipse cx='176' cy='148' rx='74' ry='62' fill='#ffffff' stroke='#475569' stroke-width='3'/><ellipse cx='136' cy='116' rx='20' ry='14' fill='#334155'/><ellipse cx='176' cy='182' rx='44' ry='26' fill='#fbcfe8' stroke='#db2777' stroke-width='2.5'/><circle cx='150' cy='138' r='5' fill='#1f2430'/><circle cx='202' cy='138' r='5' fill='#1f2430'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">Moo!</text>
+  </g>
+
+  <!-- Hiragana む integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 18 32 Q 38 29 56 26"/>
+      <path d="M 38 14 L 38 66 C 38 77, 22 77, 22 66 C 22 55, 36 53, 38 65 C 40 82, 54 85, 72 82 C 82 80, 84 71, 82 60"/>
+      <path d="M 70 28 Q 79 34 86 42"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 18 32 Q 38 29 56 26"/>
+      <path d="M 38 14 L 38 66 C 38 77, 22 77, 22 66 C 22 55, 36 53, 38 65 C 40 82, 54 85, 72 82 C 82 80, 84 71, 82 60"/>
+      <path d="M 70 28 Q 79 34 86 42"/>
+    </g>
+  </g>
+</svg>

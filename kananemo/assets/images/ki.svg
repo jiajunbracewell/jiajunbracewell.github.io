@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-ki desc-ki">
+  <title id="title-ki">Hiragana き (ki) Mnemonic Illustration</title>
+  <desc id="desc-ki">A golden antique key with two top teeth and a rounded bow handle forming the shape of き.</desc>
+
+  <defs>
+    <linearGradient id="bg-ki" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fefce8"/>
+      <stop offset="100%" stop-color="#fff7ed"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-ki)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <rect x='116' y='88' width='100' height='16' rx='8' transform='rotate(-8 166 96)' fill='#facc15' stroke='#b45309' stroke-width='3'/><rect x='112' y='124' width='106' height='16' rx='8' transform='rotate(-8 165 132)' fill='#facc15' stroke='#b45309' stroke-width='3'/><line x1='158' y1='64' x2='188' y2='168' stroke='#facc15' stroke-width='18' stroke-linecap='round'/><circle cx='176' cy='206' r='36' fill='none' stroke='#eab308' stroke-width='14'/><circle cx='176' cy='206' r='36' fill='none' stroke='#b45309' stroke-width='3'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">key!</text>
+  </g>
+
+  <!-- Hiragana き integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 24 28 Q 48 25 72 20"/>
+      <path d="M 22 47 Q 49 43 76 38"/>
+      <path d="M 42 13 C 47 32, 54 50, 62 63"/>
+      <path d="M 32 68 C 28 80, 42 88, 66 84"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 24 28 Q 48 25 72 20"/>
+      <path d="M 22 47 Q 49 43 76 38"/>
+      <path d="M 42 13 C 47 32, 54 50, 62 63"/>
+      <path d="M 32 68 C 28 80, 42 88, 66 84"/>
+    </g>
+  </g>
+</svg>

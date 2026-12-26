@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-to desc-to">
+  <title id="title-to">Hiragana と (to) Mnemonic Illustration</title>
+  <desc id="desc-to">A cartoon foot with a big rounded toe and a little thorn sticking into it in the shape of と.</desc>
+
+  <defs>
+    <linearGradient id="bg-to" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef2f2"/>
+      <stop offset="100%" stop-color="#fff7ed"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-to)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <path d='M 320 144 C 242 138, 174 146, 134 176 C 110 194, 114 232, 152 238 C 204 246, 274 236, 320 228 Z' fill='#ffe2c6' stroke='#c78f69' stroke-width='3.5'/><ellipse cx='144' cy='196' rx='18' ry='12' transform='rotate(-12 144 196)' fill='#fff1f2' stroke='#d4a38a' stroke-width='2'/><polygon points='164,148 148,88 172,140' fill='#22c55e' stroke='#15803d' stroke-width='2.5'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">toe!</text>
+  </g>
+
+  <!-- Hiragana と integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 38 16 C 41 30, 44 42, 48 52"/>
+      <path d="M 74 36 C 50 48, 30 58, 30 72 C 30 84, 52 86, 78 82"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 38 16 C 41 30, 44 42, 48 52"/>
+      <path d="M 74 36 C 50 48, 30 58, 30 72 C 30 84, 52 86, 78 82"/>
+    </g>
+  </g>
+</svg>

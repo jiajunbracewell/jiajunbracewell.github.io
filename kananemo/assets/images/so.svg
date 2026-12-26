@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-so desc-so">
+  <title id="title-so">Hiragana そ (so) Mnemonic Illustration</title>
+  <desc id="desc-so">A cozy fabric patch being stitched together with a sewing needle and zigzag thread shaped like そ.</desc>
+
+  <defs>
+    <linearGradient id="bg-so" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fdf4ff"/>
+      <stop offset="100%" stop-color="#fff7ed"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-so)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <rect x='74' y='54' width='206' height='176' rx='22' fill='#e9d5ff' stroke='#9333ea' stroke-width='3' stroke-dasharray='10 6'/><line x1='256' y1='196' x2='314' y2='146' stroke='#64748b' stroke-width='5' stroke-linecap='round'/><circle cx='96' cy='196' r='16' fill='#f472b6' stroke='#be185d' stroke-width='2.5'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">sew!</text>
+  </g>
+
+  <!-- Hiragana そ integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 32 22 L 64 20 L 28 50 L 74 44 C 54 54, 44 69, 54 80 C 60 86, 70 86, 78 83"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 32 22 L 64 20 L 28 50 L 74 44 C 54 54, 44 69, 54 80 C 60 86, 70 86, 78 83"/>
+    </g>
+  </g>
+</svg>

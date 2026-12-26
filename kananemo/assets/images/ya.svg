@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-ya desc-ya">
+  <title id="title-ya">Hiragana や (ya) Mnemonic Illustration</title>
+  <desc id="desc-ya">A cute woolly yak standing on a mountain meadow with horns and leg shaped like や.</desc>
+
+  <defs>
+    <linearGradient id="bg-ya" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fefce8"/>
+      <stop offset="100%" stop-color="#f0fdf4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-ya)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <path d='M 8 214 Q 180 192 352 214 L 352 272 L 8 272 Z' fill='#bbf7d0' opacity='0.8'/><ellipse cx='186' cy='162' rx='68' ry='44' fill='#92400e' opacity='0.75'/><circle cx='128' cy='144' r='30' fill='#78350f' opacity='0.85'/><circle cx='118' cy='140' r='4' fill='#ffffff'/><path d='M 114 120 Q 102 96 120 92' fill='none' stroke='#fef3c7' stroke-width='6' stroke-linecap='round'/><path d='M 142 118 Q 154 96 140 90' fill='none' stroke='#fef3c7' stroke-width='6' stroke-linecap='round'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">yak!</text>
+  </g>
+
+  <!-- Hiragana や integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 18 50 C 44 36, 76 30, 82 48 C 86 60, 74 71, 60 68"/>
+      <path d="M 54 16 Q 59 24 62 32"/>
+      <path d="M 34 20 C 40 44, 48 66, 56 86"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 18 50 C 44 36, 76 30, 82 48 C 86 60, 74 71, 60 68"/>
+      <path d="M 54 16 Q 59 24 62 32"/>
+      <path d="M 34 20 C 40 44, 48 66, 56 86"/>
+    </g>
+  </g>
+</svg>

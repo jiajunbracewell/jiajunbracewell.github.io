@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-ha desc-ha">
+  <title id="title-ha">Hiragana は (ha) Mnemonic Illustration</title>
+  <desc id="desc-ha">An ice rink scene with a hockey stick and black puck shaped like は.</desc>
+
+  <defs>
+    <linearGradient id="bg-ha" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#ecfeff"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-ha)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <ellipse cx='180' cy='230' rx='146' ry='30' fill='#bae6fd' opacity='0.65'/><line x1='40' y1='224' x2='320' y2='224' stroke='#ef4444' stroke-width='3' opacity='0.45'/><ellipse cx='152' cy='222' rx='20' ry='9' fill='#1e293b'/><path d='M 210 76 L 210 198 L 166 208' fill='none' stroke='#92400e' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' opacity='0.45'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">ha-ha!</text>
+  </g>
+
+  <!-- Hiragana は integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 24 20 C 19 46, 19 70, 26 84 C 29 80, 32 74, 34 68"/>
+      <path d="M 47 36 Q 64 34 81 30"/>
+      <path d="M 67 16 L 67 70 C 67 84, 46 86, 45 75 C 44 65, 62 63, 83 78"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 24 20 C 19 46, 19 70, 26 84 C 29 80, 32 74, 34 68"/>
+      <path d="M 47 36 Q 64 34 81 30"/>
+      <path d="M 67 16 L 67 70 C 67 84, 46 86, 45 75 C 44 65, 62 63, 83 78"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-ro desc-ro">
+  <title id="title-ro">Hiragana ろ (ro) Mnemonic Illustration</title>
+  <desc id="desc-ro">An open number-3 track with a little red ruby rolling away off to the side forming ろ.</desc>
+
+  <defs>
+    <linearGradient id="bg-ro" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#fef2f2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-ro)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <path d='M 10 230 L 350 230' stroke='#cbd5e1' stroke-width='4' stroke-dasharray='10 8'/><polygon points='48,202 68,202 78,214 58,236 38,214' fill='#ef4444' stroke='#991b1b' stroke-width='2.5'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">rolled!</text>
+  </g>
+
+  <!-- Hiragana ろ integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 30 22 L 66 18 L 30 54 C 46 42, 76 44, 80 63 C 83 80, 62 88, 38 87"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 30 22 L 66 18 L 30 54 C 46 42, 76 44, 80 63 C 83 80, 62 88, 38 87"/>
+    </g>
+  </g>
+</svg>

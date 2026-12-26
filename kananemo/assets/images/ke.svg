@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-ke desc-ke">
+  <title id="title-ke">Hiragana け (ke) Mnemonic Illustration</title>
+  <desc id="desc-ke">A cozy wooden cider keg with metal hoops whose outline forms the shape of け.</desc>
+
+  <defs>
+    <linearGradient id="bg-ke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fff7ed"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-ke)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <path d='M 118 76 C 98 124, 98 184, 122 222 L 216 222 C 238 184, 238 124, 214 76 Z' fill='#d99a6c' stroke='#7c4a21' stroke-width='3.5'/><ellipse cx='166' cy='76' rx='48' ry='12' fill='#e6b28a' stroke='#7c4a21' stroke-width='3'/><path d='M 106 122 Q 166 132 226 122' fill='none' stroke='#64748b' stroke-width='8'/><path d='M 108 182 Q 166 192 224 182' fill='none' stroke='#64748b' stroke-width='8'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">keg!</text>
+  </g>
+
+  <!-- Hiragana け integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 26 20 C 20 44, 21 68, 28 84 C 31 80, 34 74, 37 68"/>
+      <path d="M 48 39 Q 66 37 82 34"/>
+      <path d="M 67 16 C 68 46, 65 72, 54 86"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 26 20 C 20 44, 21 68, 28 84 C 31 80, 34 74, 37 68"/>
+      <path d="M 48 39 Q 66 37 82 34"/>
+      <path d="M 67 16 C 68 46, 65 72, 54 86"/>
+    </g>
+  </g>
+</svg>

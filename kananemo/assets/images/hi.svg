@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-hi desc-hi">
+  <title id="title-hi">Hiragana ひ (hi) Mnemonic Illustration</title>
+  <desc id="desc-hi">A joyful cartoon face with a giant U-shaped smile forming the shape of ひ.</desc>
+
+  <defs>
+    <linearGradient id="bg-hi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fefce8"/>
+      <stop offset="100%" stop-color="#fdf2f8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-hi)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <circle cx='176' cy='144' r='84' fill='#ffe2c6' stroke='#c78f69' stroke-width='3'/><circle cx='144' cy='112' r='7' fill='#1f2430'/><circle cx='208' cy='112' r='7' fill='#1f2430'/><ellipse cx='114' cy='138' rx='12' ry='7' fill='#fda4af' opacity='0.7'/><ellipse cx='238' cy='138' rx='12' ry='7' fill='#fda4af' opacity='0.7'/><path d='M 124 140 C 124 202, 224 202, 224 140 Z' fill='#f43f5e' opacity='0.28'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">hee!</text>
+  </g>
+
+  <!-- Hiragana ひ integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 18 32 Q 30 28 38 25 C 24 46, 24 78, 47 80 C 65 81, 70 58, 65 28 C 72 44, 79 58, 86 68"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 18 32 Q 30 28 38 25 C 24 46, 24 78, 47 80 C 65 81, 70 58, 65 28 C 72 44, 79 58, 86 68"/>
+    </g>
+  </g>
+</svg>

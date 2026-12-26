@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-tsu desc-tsu">
+  <title id="title-tsu">Hiragana つ (tsu) Mnemonic Illustration</title>
+  <desc id="desc-tsu">A curling blue ocean wave with white sea foam arching over in the exact shape of つ.</desc>
+
+  <defs>
+    <linearGradient id="bg-tsu" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-tsu)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <path d='M 10 218 C 72 150, 140 94, 214 102 C 266 108, 286 154, 260 190 C 238 218, 198 218, 174 206 C 218 198, 232 162, 206 146 C 174 126, 118 168, 84 226 L 350 226 L 350 272 L 10 272 Z' fill='#38bdf8' stroke='#0284c7' stroke-width='3'/><circle cx='200' cy='116' r='8' fill='#ffffff'/><circle cx='222' cy='120' r='6' fill='#ffffff'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">tsunami!</text>
+  </g>
+
+  <!-- Hiragana つ integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 18 44 C 44 30, 82 28, 83 54 C 84 74, 65 82, 42 84"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 18 44 C 44 30, 82 28, 83 54 C 84 74, 65 82, 42 84"/>
+    </g>
+  </g>
+</svg>

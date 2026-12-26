@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-se desc-se">
+  <title id="title-se">Hiragana せ (se) Mnemonic Illustration</title>
+  <desc id="desc-se">A cheerful face saying Say cheese with a wide grin and teeth shaped like せ.</desc>
+
+  <defs>
+    <linearGradient id="bg-se" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fefce8"/>
+      <stop offset="100%" stop-color="#fdf2f8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-se)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <circle cx='174' cy='146' r='82' fill='#ffe2c6' stroke='#c78f69' stroke-width='3'/><circle cx='144' cy='108' r='6' fill='#1f2430'/><circle cx='204' cy='108' r='6' fill='#1f2430'/><rect x='136' y='130' width='76' height='58' rx='18' fill='#be123c'/><rect x='148' y='130' width='52' height='18' rx='4' fill='#ffffff'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">say!</text>
+  </g>
+
+  <!-- Hiragana せ integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 18 42 Q 50 38 84 34"/>
+      <path d="M 67 16 L 67 52 C 67 59, 61 61, 56 58"/>
+      <path d="M 37 18 L 37 68 C 37 82, 56 84, 77 80"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 18 42 Q 50 38 84 34"/>
+      <path d="M 67 16 L 67 52 C 67 59, 61 61, 56 58"/>
+      <path d="M 37 18 L 37 68 C 37 82, 56 84, 77 80"/>
+    </g>
+  </g>
+</svg>

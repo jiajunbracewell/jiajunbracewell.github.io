@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-fu desc-fu">
+  <title id="title-fu">Hiragana ふ (fu) Mnemonic Illustration</title>
+  <desc id="desc-fu">Snow-capped Mount Fuji framed by two floating clouds in the exact 4-stroke shape of ふ.</desc>
+
+  <defs>
+    <linearGradient id="bg-fu" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#fdf2f8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-fu)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <circle cx='176' cy='112' r='46' fill='#fecaca' opacity='0.8'/><polygon points='44,244 152,118 200,118 308,244' fill='#60a5fa' stroke='#2563eb' stroke-width='3' stroke-linejoin='round'/><polygon points='152,118 200,118 220,146 196,138 176,152 156,138 132,146' fill='#ffffff'/><ellipse cx='96' cy='186' rx='28' ry='14' fill='#ffffff' opacity='0.9'/><ellipse cx='256' cy='184' rx='28' ry='14' fill='#ffffff' opacity='0.9'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">Fuji!</text>
+  </g>
+
+  <!-- Hiragana ふ integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 42 16 Q 52 21 58 26"/>
+      <path d="M 44 43 C 58 50, 66 64, 58 78 C 53 84, 42 84, 34 80"/>
+      <path d="M 24 56 C 18 65, 16 74, 20 82"/>
+      <path d="M 74 54 C 81 62, 85 71, 86 80"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 42 16 Q 52 21 58 26"/>
+      <path d="M 44 43 C 58 50, 66 64, 58 78 C 53 84, 42 84, 34 80"/>
+      <path d="M 24 56 C 18 65, 16 74, 20 82"/>
+      <path d="M 74 54 C 81 62, 85 71, 86 80"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-na desc-na">
+  <title id="title-na">Hiragana な (na) Mnemonic Illustration</title>
+  <desc id="desc-na">A warm golden rope looped into a tidy knot on a wooden post in the shape of な.</desc>
+
+  <defs>
+    <linearGradient id="bg-na" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="100%" stop-color="#f0fdf4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-na)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <rect x='64' y='64' width='22' height='168' rx='8' fill='#d99a6c' stroke='#7c4a21' stroke-width='3'/><path d='M 86 112 Q 160 118 206 164' fill='none' stroke='#eab308' stroke-width='14' stroke-linecap='round'/><circle cx='176' cy='190' r='22' fill='none' stroke='#ca8a04' stroke-width='12'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">knot!</text>
+  </g>
+
+  <!-- Hiragana な integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 18 32 Q 38 29 54 25"/>
+      <path d="M 38 14 C 33 38, 27 56, 20 72"/>
+      <path d="M 66 26 Q 76 31 84 38"/>
+      <path d="M 62 46 L 62 74 C 62 85, 45 86, 44 76 C 43 66, 59 64, 79 77"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 18 32 Q 38 29 54 25"/>
+      <path d="M 38 14 C 33 38, 27 56, 20 72"/>
+      <path d="M 66 26 Q 76 31 84 38"/>
+      <path d="M 62 46 L 62 74 C 62 85, 45 86, 44 76 C 43 66, 59 64, 79 77"/>
+    </g>
+  </g>
+</svg>

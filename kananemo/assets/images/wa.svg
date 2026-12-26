@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-wa desc-wa">
+  <title id="title-wa">Hiragana わ (wa) Mnemonic Illustration</title>
+  <desc id="desc-wa">A sparkling blue waterfall cascading down beside a tall green tree in the shape of わ.</desc>
+
+  <defs>
+    <linearGradient id="bg-wa" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ecfeff"/>
+      <stop offset="100%" stop-color="#f0fdf4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-wa)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <path d='M 140 156 C 176 112, 232 104, 248 142 C 260 172, 248 214, 210 232' fill='none' stroke='#38bdf8' stroke-width='28' stroke-linecap='round' opacity='0.65'/><ellipse cx='212' cy='236' rx='68' ry='18' fill='#7dd3fc' opacity='0.8'/><rect x='118' y='88' width='24' height='156' rx='8' fill='#92400e' opacity='0.75'/><circle cx='130' cy='82' r='34' fill='#4ade80' opacity='0.75'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">water!</text>
+  </g>
+
+  <!-- Hiragana わ integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 32 14 L 32 86"/>
+      <path d="M 16 34 L 40 30 L 18 66 C 36 44, 68 30, 80 46 C 88 60, 78 82, 54 86"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 32 14 L 32 86"/>
+      <path d="M 16 34 L 40 30 L 18 66 C 36 44, 68 30, 80 46 C 88 60, 78 82, 54 86"/>
+    </g>
+  </g>
+</svg>

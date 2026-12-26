@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-he desc-he">
+  <title id="title-he">Hiragana へ (he) Mnemonic Illustration</title>
+  <desc id="desc-he">A bright mountain peak pointing up toward fluffy clouds in the sky in the shape of へ.</desc>
+
+  <defs>
+    <linearGradient id="bg-he" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#f0fdf4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-he)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <ellipse cx='106' cy='72' rx='34' ry='16' fill='#ffffff'/><ellipse cx='252' cy='84' rx='38' ry='16' fill='#ffffff'/><polygon points='24,256 146,112 336,256' fill='#86efac' stroke='#16a34a' stroke-width='3.5' stroke-linejoin='round'/><polygon points='146,112 114,150 148,142 182,152' fill='#ffffff'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">heaven!</text>
+  </g>
+
+  <!-- Hiragana へ integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 16 62 L 38 36 L 86 70"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 16 62 L 38 36 L 86 70"/>
+    </g>
+  </g>
+</svg>

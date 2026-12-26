@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-ku desc-ku">
+  <title id="title-ku">Hiragana く (ku) Mnemonic Illustration</title>
+  <desc id="desc-ku">A cheerful cuckoo bird peeking out with an open V-shaped beak forming the shape of く.</desc>
+
+  <defs>
+    <linearGradient id="bg-ku" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#ecfeff"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-ku)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <circle cx='242' cy='144' r='56' fill='#7dd3fc' stroke='#0369a1' stroke-width='3.5'/><circle cx='228' cy='128' r='10' fill='#ffffff'/><circle cx='225' cy='128' r='5' fill='#1f2430'/><polygon points='196,118 118,144 196,174 176,144' fill='#fbbf24' stroke='#b45309' stroke-width='3' stroke-linejoin='round'/><path d='M 88 124 Q 76 144 88 164' fill='none' stroke='#0284c7' stroke-width='3' stroke-linecap='round'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">ku-ku!</text>
+  </g>
+
+  <!-- Hiragana く integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 64 16 L 34 49 L 66 84"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 64 16 L 34 49 L 66 84"/>
+    </g>
+  </g>
+</svg>

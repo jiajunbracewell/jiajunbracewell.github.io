@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-ma desc-ma">
+  <title id="title-ma">Hiragana ま (ma) Mnemonic Illustration</title>
+  <desc id="desc-ma">A cheerful sailboat with a tall mast and two cross-yards shaped like ま.</desc>
+
+  <defs>
+    <linearGradient id="bg-ma" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#fefce8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-ma)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <path d='M 10 218 Q 90 202 180 218 T 350 218 L 350 272 L 10 272 Z' fill='#7dd3fc' opacity='0.75'/><path d='M 90 198 L 262 198 L 236 232 L 116 232 Z' fill='#d97706' stroke='#78350f' stroke-width='3'/><rect x='118' y='96' width='116' height='36' rx='8' fill='#ffffff' stroke='#cbd5e1' stroke-width='2.5'/><rect x='126' y='138' width='100' height='34' rx='8' fill='#ffffff' stroke='#cbd5e1' stroke-width='2.5'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">mast!</text>
+  </g>
+
+  <!-- Hiragana ま integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 22 28 Q 50 25 78 22"/>
+      <path d="M 26 48 Q 50 45 74 42"/>
+      <path d="M 50 12 L 50 74 C 50 86, 30 87, 29 76 C 28 65, 50 64, 78 78"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 22 28 Q 50 25 78 22"/>
+      <path d="M 26 48 Q 50 45 74 42"/>
+      <path d="M 50 12 L 50 74 C 50 86, 30 87, 29 76 C 28 65, 50 64, 78 78"/>
+    </g>
+  </g>
+</svg>

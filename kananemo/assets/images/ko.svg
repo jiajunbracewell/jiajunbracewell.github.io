@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-ko desc-ko">
+  <title id="title-ko">Hiragana こ (ko) Mnemonic Illustration</title>
+  <desc id="desc-ko">Two colorful orange and white koi fish curving parallel to each other in a blue pond forming こ.</desc>
+
+  <defs>
+    <linearGradient id="bg-ko" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#ecfdf5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-ko)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <ellipse cx='180' cy='144' rx='132' ry='92' fill='#bae6fd' opacity='0.55'/><path d='M 122 104 Q 174 90 222 108' fill='none' stroke='#fb923c' stroke-width='22' stroke-linecap='round'/><circle cx='222' cy='108' r='11' fill='#fb923c'/><path d='M 118 184 Q 174 206 232 190' fill='none' stroke='#f97316' stroke-width='22' stroke-linecap='round'/><circle cx='118' cy='184' r='11' fill='#f97316'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">koi!</text>
+  </g>
+
+  <!-- Hiragana こ integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 28 28 Q 52 24 72 30 Q 67 35 61 38"/>
+      <path d="M 24 64 C 24 79, 48 82, 76 76"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 28 28 Q 52 24 72 30 Q 67 35 61 38"/>
+      <path d="M 24 64 C 24 79, 48 82, 76 76"/>
+    </g>
+  </g>
+</svg>

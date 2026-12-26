@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-a desc-a">
+  <title id="title-a">Hiragana あ Dentist Mnemonic Illustration</title>
+  <desc id="desc-a">A friendly person sitting in a dentist chair opening their mouth wide to say Ahh, with the strokes of the hiragana character あ clearly integrated over their face and wide-open mouth.</desc>
+
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff8f1"/>
+      <stop offset="100%" stop-color="#f3f7ff"/>
+    </linearGradient>
+    <linearGradient id="chair-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7aa7e0"/>
+      <stop offset="100%" stop-color="#537cb8"/>
+    </linearGradient>
+    <linearGradient id="lamp-glow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff6c2" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#fff6c2" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-grad)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Dentist overhead lamp & gentle light cone -->
+  <path d="M 18 0 L 70 0 L 70 28" fill="none" stroke="#9aa8bd" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 46 28 Q 70 16 94 28 L 88 42 Q 70 48 52 42 Z" fill="#dce5f2" stroke="#64748b" stroke-width="2.5"/>
+  <polygon points="54,42 86,42 152,165 60,165" fill="url(#lamp-glow)"/>
+
+  <!-- Dentist chair backrest & headrest -->
+  <rect x="76" y="48" width="166" height="196" rx="34" fill="url(#chair-grad)" stroke="#3b5a8a" stroke-width="3"/>
+  <rect x="108" y="34" width="102" height="44" rx="18" fill="#8fb8ec" stroke="#3b5a8a" stroke-width="3"/>
+  <!-- Chair armrests -->
+  <rect x="54" y="176" width="34" height="72" rx="14" fill="#638ec7" stroke="#3b5a8a" stroke-width="3"/>
+  <rect x="230" y="176" width="34" height="72" rx="14" fill="#638ec7" stroke="#3b5a8a" stroke-width="3"/>
+
+  <!-- Patient shoulders & paper dental bib -->
+  <path d="M 88 244 C 92 198, 226 198, 230 244 Z" fill="#ffffff" stroke="#3b5a8a" stroke-width="3"/>
+  <path d="M 116 206 L 202 206 L 194 244 L 124 244 Z" fill="#dff3ee" stroke="#68a89a" stroke-width="2"/>
+  <!-- Bib chain dots -->
+  <path d="M 116 208 Q 159 224 202 208" fill="none" stroke="#8aa3b8" stroke-width="2" stroke-dasharray="3 4"/>
+
+  <!-- Patient head (tilted slightly back in dentist chair) -->
+  <circle cx="159" cy="134" r="64" fill="#ffe2c6" stroke="#8a5a3c" stroke-width="3"/>
+  <!-- Ears -->
+  <circle cx="94" cy="134" r="12" fill="#ffe2c6" stroke="#8a5a3c" stroke-width="3"/>
+  <circle cx="224" cy="134" r="12" fill="#ffe2c6" stroke="#8a5a3c" stroke-width="3"/>
+  <!-- Friendly hair tuft -->
+  <path d="M 101 114 C 102 68, 214 66, 218 114 C 202 95, 180 90, 159 92 C 138 90, 114 96, 101 114 Z" fill="#3a3345" stroke="#262030" stroke-width="2.5"/>
+
+  <!-- Cute rosy cheeks & relaxed eyes -->
+  <ellipse cx="118" cy="144" rx="10" ry="6" fill="#f7a6a6" opacity="0.55"/>
+  <ellipse cx="200" cy="144" rx="10" ry="6" fill="#f7a6a6" opacity="0.55"/>
+  <path d="M 124 122 Q 134 114 144 122" fill="none" stroke="#3a3345" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M 174 122 Q 184 114 194 122" fill="none" stroke="#3a3345" stroke-width="3.2" stroke-linecap="round"/>
+
+  <!-- Wide-open mouth ("Ahh!") positioned directly inside the loop of あ -->
+  <path d="M 122 152 C 122 132, 198 132, 198 158 C 198 188, 178 198, 156 198 C 130 198, 122 178, 122 152 Z" fill="#8f2436" stroke="#5e1622" stroke-width="2.5"/>
+  <!-- Upper teeth -->
+  <path d="M 134 141 Q 159 149 184 141 L 181 151 Q 159 156 137 151 Z" fill="#ffffff"/>
+  <!-- Pink tongue inside the open mouth -->
+  <path d="M 134 184 Q 159 166 184 184 Q 160 198 134 184 Z" fill="#f06e84"/>
+
+  <!-- Dentist's hand-held round dental mirror pointing toward the open mouth -->
+  <g transform="translate(226, 146) rotate(-18)">
+    <line x1="20" y1="68" x2="72" y2="112" stroke="#94a3b8" stroke-width="7" stroke-linecap="round"/>
+    <line x1="20" y1="68" x2="72" y2="112" stroke="#e2e8f0" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="12" cy="58" r="14" fill="#d9f0ff" stroke="#64748b" stroke-width="3.5"/>
+    <path d="M 6 53 Q 11 49 17 52" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Speech bubble "Ahh!" -->
+  <g transform="translate(244, 46)">
+    <rect x="0" y="0" width="96" height="52" rx="22" fill="#ffffff" stroke="#d95341" stroke-width="2.8"/>
+    <path d="M 12 45 L -4 60 L 24 50 Z" fill="#ffffff" stroke="#d95341" stroke-width="2.8" stroke-linejoin="round"/>
+    <rect x="6" y="34" width="24" height="16" fill="#ffffff"/>
+    <text x="48" y="34" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="23" font-weight="800" fill="#d95341">Ahh!</text>
+  </g>
+
+  <!-- =========================================================================
+       HIRAGANA あ INTEGRATED CLEARLY INTO THE DENTIST SCENE
+       White halo + bold vermilion strokes make the あ silhouette unmistakable
+       ========================================================================= -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(87, 56) scale(1.48)">
+    <!-- Soft white outline halo for instant legibility over the illustration -->
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.9">
+      <path d="M 24 30 Q 48 27 74 23"/>
+      <path d="M 46 12 Q 40 48 48 82"/>
+      <path d="M 65 40 C 56 62, 34 80, 23 76 C 14 72, 16 55, 34 47 C 54 38, 80 43, 81 63 C 82 77, 69 86, 54 88"/>
+    </g>
+
+    <!-- Actual bold あ strokes matching verified 3-stroke handwriting shape -->
+    <g stroke="#d95341" stroke-width="6.6">
+      <!-- Stroke 1: Horizontal top bar -->
+      <path d="M 24 30 Q 48 27 74 23"/>
+      <!-- Stroke 2: Slightly curved vertical spine -->
+      <path d="M 46 12 Q 40 48 48 82"/>
+      <!-- Stroke 3: Wide open mouth loop -->
+      <path d="M 65 40 C 56 62, 34 80, 23 76 C 14 72, 16 55, 34 47 C 54 38, 80 43, 81 63 C 82 77, 69 86, 54 88"/>
+    </g>
+  </g>
+</svg>

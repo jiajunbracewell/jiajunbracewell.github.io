@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-chi desc-chi">
+  <title id="title-chi">Hiragana ち (chi) Mnemonic Illustration</title>
+  <desc id="desc-chi">A festive cheerleader with pom-poms forming the curved number-5 shape of ち.</desc>
+
+  <defs>
+    <linearGradient id="bg-chi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fdf2f8"/>
+      <stop offset="100%" stop-color="#fffbeb"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-chi)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <circle cx='96' cy='96' r='24' fill='#f472b6' opacity='0.8'/><circle cx='256' cy='92' r='24' fill='#fbbf24' opacity='0.8'/><circle cx='80' cy='182' r='7' fill='#60a5fa'/><circle cx='272' cy='176' r='8' fill='#34d399'/><text x='176' y='220' text-anchor='middle' font-family='Plus Jakarta Sans, sans-serif' font-size='160' font-weight='800' fill='#fce7f3'>5</text>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">cheer!</text>
+  </g>
+
+  <!-- Hiragana ち integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 22 30 Q 48 27 74 23"/>
+      <path d="M 45 14 C 42 32, 39 46, 36 58 C 48 48, 72 47, 76 64 C 79 79, 64 88, 43 87"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 22 30 Q 48 27 74 23"/>
+      <path d="M 45 14 C 42 32, 39 46, 36 58 C 48 48, 72 47, 76 64 C 79 79, 64 88, 43 87"/>
+    </g>
+  </g>
+</svg>

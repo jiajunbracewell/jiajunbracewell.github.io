@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-yu desc-yu">
+  <title id="title-yu">Hiragana ゆ (yu) Mnemonic Illustration</title>
+  <desc id="desc-yu">A cheerful striped tropical fish swimming across blue water in the exact shape of ゆ.</desc>
+
+  <defs>
+    <linearGradient id="bg-yu" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ecfeff"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-yu)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <polygon points='86,120 124,154 86,188' fill='#fb923c' stroke='#c2410c' stroke-width='3' stroke-linejoin='round'/><ellipse cx='192' cy='154' rx='74' ry='50' fill='#38bdf8' stroke='#0369a1' stroke-width='3.5'/><circle cx='232' cy='144' r='9' fill='#ffffff'/><circle cx='235' cy='144' r='4.5' fill='#1f2430'/><circle cx='288' cy='116' r='8' fill='#ffffff' opacity='0.8'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">you!</text>
+  </g>
+
+  <!-- Hiragana ゆ integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 22 24 C 18 46, 18 68, 24 80 C 30 64, 48 34, 68 38 C 84 42, 86 64, 72 74 C 58 83, 40 78, 34 68"/>
+      <path d="M 56 16 C 58 46, 54 72, 42 88"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 22 24 C 18 46, 18 68, 24 80 C 30 64, 48 34, 68 38 C 84 42, 86 64, 72 74 C 58 83, 40 78, 34 68"/>
+      <path d="M 56 16 C 58 46, 54 72, 42 88"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title-wo desc-wo">
+  <title id="title-wo">Hiragana を (wo) Mnemonic Illustration</title>
+  <desc id="desc-wo">A playful acrobat balancing atop a big round circus ball saying Whoa in the shape of を.</desc>
+
+  <defs>
+    <linearGradient id="bg-wo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fdf4ff"/>
+      <stop offset="100%" stop-color="#fffbeb"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded studio backdrop -->
+  <rect x="6" y="6" width="348" height="268" rx="24" fill="url(#bg-wo)" stroke="#e8e0d3" stroke-width="2"/>
+
+  <!-- Original mnemonic scene -->
+  <circle cx='192' cy='196' r='52' fill='#fde047' stroke='#d97706' stroke-width='3'/><path d='M 146 172 Q 192 204 238 172' fill='none' stroke='#f43f5e' stroke-width='8'/><path d='M 146 218 Q 192 188 238 218' fill='none' stroke='#3b82f6' stroke-width='8'/>
+
+  <!-- Sound badge -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="96" height="40" rx="20" fill="#ffffff" stroke="#d95341" stroke-width="2.5"/>
+    <text x="48" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#d95341">Whoa!</text>
+  </g>
+
+  <!-- Hiragana を integrated clearly over the scene -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96, 62) scale(1.62)">
+    <g stroke="#ffffff" stroke-width="11.5" opacity="0.92">
+      <path d="M 22 26 Q 48 24 74 20"/>
+      <path d="M 48 12 C 42 28, 34 44, 24 54 C 36 44, 52 44, 56 54 L 56 70"/>
+      <path d="M 78 46 C 52 54, 30 62, 32 76 C 34 87, 56 88, 80 84"/>
+    </g>
+    <g stroke="#d95341" stroke-width="6.4">
+      <path d="M 22 26 Q 48 24 74 20"/>
+      <path d="M 48 12 C 42 28, 34 44, 24 54 C 36 44, 52 44, 56 54 L 56 70"/>
+      <path d="M 78 46 C 52 54, 30 62, 32 76 C 34 87, 56 88, 80 84"/>
+    </g>
+  </g>
+</svg>
