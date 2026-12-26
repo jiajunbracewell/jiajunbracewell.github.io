@@ -3,9 +3,1162 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hello World</title>
+  <title>Jiajun Bracewell, Ph.D. — Chinese &amp; Japanese Language Educator</title>
+  <meta name="description" content="Personal academic website of Dr. Jiajun Bracewell, Chinese and Japanese Language Educator leveraging AI to build interactive language learning tools.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-subtle: #f8f9fc;
+      --surface: #ffffff;
+      --border: #e6e9f2;
+      --border-strong: #d5daea;
+      --text-primary: #0f172a;
+      --text-secondary: #525c6e;
+      --text-muted: #6b7280;
+      --accent-highlight: #d8ddff;
+      --accent-soft: #eef0ff;
+      --accent-ink: #3730a3;
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --radius-sm: 10px;
+      --max-width: 1120px;
+      --nav-height: 76px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--nav-height) + 24px);
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--text-primary);
+      background-color: var(--bg);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    /* Subtle atmospheric glow matching reference top-right */
+    .page-glow {
+      position: fixed;
+      top: -140px;
+      right: -120px;
+      width: 680px;
+      height: 680px;
+      background: radial-gradient(circle, rgba(216, 221, 255, 0.45) 0%, rgba(238, 240, 255, 0.18) 45%, rgba(255, 255, 255, 0) 72%);
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* Header / Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      height: var(--nav-height);
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid #eef0f6;
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    nav a {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text-primary);
+      text-decoration: none;
+      transition: color 0.18s ease;
+    }
+
+    nav a:hover,
+    nav a:focus-visible {
+      color: var(--accent-ink);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px;
+      cursor: pointer;
+      color: var(--text-primary);
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 72px 0 88px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(300px, 0.85fr);
+      gap: 56px;
+      align-items: center;
+    }
+
+    .eyebrow-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 9999px;
+      background: #f8f9fc;
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+      font-weight: 500;
+      margin-bottom: 24px;
+    }
+
+    .eyebrow-pill svg {
+      width: 15px;
+      height: 15px;
+      color: #64748b;
+      flex-shrink: 0;
+    }
+
+    .hero h1 {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      font-size: clamp(2.4rem, 4.6vw, 3.65rem);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.032em;
+      color: var(--text-primary);
+      margin-bottom: 26px;
+    }
+
+    .highlight {
+      background-color: var(--accent-highlight);
+      color: inherit;
+      padding: 0 8px 3px;
+      border-radius: 4px;
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+    }
+
+    .hero-lead {
+      font-size: 1.15rem;
+      line-height: 1.7;
+      color: var(--text-secondary);
+      max-width: 58ch;
+      margin-bottom: 30px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 12px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--text-primary);
+      color: #ffffff;
+      border: 1px solid var(--text-primary);
+    }
+
+    .btn-primary:hover {
+      background-color: #1e293b;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.12);
+    }
+
+    .btn-secondary {
+      background-color: #ffffff;
+      color: var(--text-primary);
+      border: 1px solid var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-subtle);
+      border-color: #bcc4dc;
+      transform: translateY(-1px);
+    }
+
+    /* Profile Card (matching reference right card) */
+    .profile-card {
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      padding: 20px;
+      box-shadow: 0 14px 36px rgba(15, 23, 42, 0.045);
+      max-width: 420px;
+      width: 100%;
+      justify-self: end;
+    }
+
+    .profile-photo-wrap {
+      width: 100%;
+      aspect-ratio: 1 / 0.95;
+      border-radius: 20px;
+      overflow: hidden;
+      background: #f1f5f9;
+      margin-bottom: 18px;
+      border: 1px solid #edf0f7;
+    }
+
+    .profile-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    .profile-meta {
+      padding: 2px 6px 4px;
+    }
+
+    .profile-location {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+
+    .profile-email {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+      text-decoration: none;
+      transition: color 0.18s ease;
+      word-break: break-all;
+    }
+
+    .profile-email:hover {
+      color: var(--accent-ink);
+    }
+
+    .profile-email svg {
+      width: 16px;
+      height: 16px;
+      color: #64748b;
+      flex-shrink: 0;
+    }
+
+    /* Sections */
+    section.content-section {
+      padding: 40px 0;
+      border-top: 1px solid #eff1f7;
+    }
+
+    .section-header {
+      margin-bottom: 18px;
+    }
+
+    .section-kicker {
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-ink);
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      font-size: clamp(1.65rem, 2.8vw, 2.15rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--text-primary);
+    }
+
+    /* Learning Tools Cards */
+    .tools-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .tool-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .tool-card:hover {
+      transform: translateY(-3px);
+      border-color: #c7cff5;
+      box-shadow: 0 14px 30px rgba(55, 48, 163, 0.06);
+    }
+
+    .tool-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 12px;
+    }
+
+    .tool-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      color: var(--accent-ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .tool-card h3 {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .tool-card p {
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+      line-height: 1.55;
+    }
+
+    .tool-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 10px;
+      border-top: 1px solid #f1f3f9;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 9999px;
+    }
+
+    .tool-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--accent-ink);
+      text-decoration: none;
+    }
+
+    .tool-link:hover {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* Teaching Experience */
+    .teaching-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      align-items: start;
+    }
+
+    .experience-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .exp-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 13px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 6px 16px;
+    }
+
+    .exp-role {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .exp-org {
+      font-size: 0.97rem;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .exp-date {
+      font-size: 0.86rem;
+      font-weight: 500;
+      color: var(--accent-ink);
+      background: var(--accent-soft);
+      padding: 4px 12px;
+      border-radius: 9999px;
+      white-space: nowrap;
+    }
+
+    .study-abroad-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px 20px;
+    }
+
+    .study-abroad-card h3 {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .study-abroad-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .study-abroad-list li {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 16px;
+    }
+
+    .program-title {
+      font-weight: 600;
+      font-size: 0.96rem;
+      color: var(--text-primary);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .program-date {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    /* Education */
+    .edu-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    .edu-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 13px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .edu-header {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .edu-degree-badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent-ink);
+      background: var(--accent-soft);
+      padding: 3px 10px;
+      border-radius: 9999px;
+      flex-shrink: 0;
+    }
+
+    .edu-card h3 {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--text-primary);
+    }
+
+    .edu-school {
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+    }
+
+    /* Publications */
+    .pub-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .filter-btn {
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 9999px;
+      padding: 7px 15px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: #c7cff5;
+      color: var(--text-primary);
+    }
+
+    .filter-btn.active {
+      background: var(--text-primary);
+      border-color: var(--text-primary);
+      color: #ffffff;
+    }
+
+    .pub-group {
+      margin-bottom: 18px;
+    }
+
+    .pub-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .pub-group.hidden {
+      display: none;
+    }
+
+    .pub-group-title {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #eef0f6;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pub-count {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      padding: 2px 8px;
+      border-radius: 9999px;
+    }
+
+    .pub-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .pub-item {
+      display: grid;
+      grid-template-columns: 32px minmax(0, 1fr);
+      gap: 10px;
+      padding: 10px 16px;
+      background: var(--surface);
+      border: 1px solid #edf0f7;
+      border-radius: 10px;
+      font-size: 0.94rem;
+      line-height: 1.52;
+      color: var(--text-secondary);
+      transition: border-color 0.16s ease, background-color 0.16s ease;
+    }
+
+    .pub-item:hover {
+      border-color: #d6dcf5;
+      background: #fcfdff;
+    }
+
+    .pub-num {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--accent-ink);
+      padding-top: 1px;
+    }
+
+    .pub-author-self {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .pub-title {
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid #eff1f7;
+      padding: 36px 0 48px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    footer a {
+      color: var(--text-secondary);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--accent-ink);
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero {
+        padding: 48px 0 64px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .profile-card {
+        justify-self: start;
+        max-width: 380px;
+      }
+
+      .teaching-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .edu-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .tools-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      nav {
+        position: absolute;
+        top: var(--nav-height);
+        left: 0;
+        right: 0;
+        background: rgba(255, 255, 255, 0.98);
+        border-bottom: 1px solid var(--border);
+        padding: 16px 28px 20px;
+        display: none;
+        box-shadow: 0 12px 24px rgba(15, 23, 42, 0.06);
+      }
+
+      nav.open {
+        display: block;
+      }
+
+      nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+      }
+    }
+  </style>
 </head>
 <body>
-  <h1>Hello World</h1>
+  <div class="page-glow" aria-hidden="true"></div>
+
+  <header>
+    <div class="container nav-inner">
+      <a class="brand" href="#home">Jiajun Bracewell, Ph.D.</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav id="siteNav" aria-label="Primary">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#tools">Learning Tools</a></li>
+          <li><a href="#teaching">Teaching</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#publications">Publications</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"></path>
+              <path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z"></path>
+            </svg>
+            <span>Chinese &amp; Japanese Educator &bull; AI-Powered Learning Tools</span>
+          </div>
+
+          <h1>
+            Reimagining language learning with interactive AI-driven tools
+          </h1>
+
+          <p class="hero-lead">
+            Chinese and Japanese Language Educator, dedicated to leveraging artificial intelligence (AI) to develop innovative, interactive learning tools that enhance students' Chinese and Japanese language learning experiences.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#tools">Explore Learning Tools</a>
+            <a class="btn btn-secondary" href="#publications">View Publications</a>
+          </div>
+        </div>
+
+        <aside class="profile-card" aria-label="Profile Summary">
+          <div class="profile-photo-wrap">
+            <img src="Jiajun.jpg" alt="Portrait of Dr. Jiajun Bracewell">
+          </div>
+          <div class="profile-meta">
+            <a class="profile-email" href="mailto:First.lastname@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>First.lastname@gmail.com</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Learning Tools -->
+    <section id="tools" class="content-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Interactive Projects</div>
+          <h2 class="section-title">Learning Tools</h2>
+        </div>
+
+        <div class="tools-grid">
+          <article class="tool-card">
+            <div>
+              <h3>Kana Jam</h3>
+              <p>
+                An interactive, game-based learning tool designed to help students practice Japanese kana recognition. Inspired by rhythm games, it makes learning Hiragana and Katakana more engaging while improving recognition speed and accuracy.
+              </p>
+            </div>
+            <div class="tool-footer">
+              <div class="tag-row">
+                <span class="tag">Rhythm Game</span>
+                <span class="tag">Hiragana &amp; Katakana</span>
+              </div>
+              <a class="tool-link" href="./KanaJam/">
+                Launch Kana Jam <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="tool-card">
+            <div>
+              <h3>Kana Mnemonics</h3>
+              <p>
+                A visual learning tool designed to help students learn Japanese Hiragana and Katakana through creative mnemonics that connect character shapes and pronunciation with familiar objects, making kana recognition and memorization easier and more engaging.
+              </p>
+            </div>
+            <div class="tool-footer">
+              <div class="tag-row">
+                <span class="tag">Visual Learning</span>
+                <span class="tag">Mnemonics</span>
+              </div>
+              <a class="tool-link" href="./kananemo/">
+                Launch Kana Mnemonics <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Teaching Experience -->
+    <section id="teaching" class="content-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Academic Career</div>
+          <h2 class="section-title">Teaching Experience</h2>
+        </div>
+
+        <div class="teaching-layout">
+          <div class="experience-list">
+            <article class="exp-card">
+              <div>
+                <div class="exp-role">Faculty</div>
+                <div class="exp-org">Dallas College</div>
+              </div>
+              <span class="exp-date">08/2013 &ndash; present</span>
+            </article>
+
+            <article class="exp-card">
+              <div>
+                <div class="exp-role">Part-time Instructor</div>
+                <div class="exp-org">The University of Texas at Dallas</div>
+              </div>
+              <span class="exp-date">08/2015&ndash;05/2016, 01/2020&ndash;12/2020</span>
+            </article>
+
+            <article class="exp-card">
+              <div>
+                <div class="exp-role">Adjunct Professor</div>
+                <div class="exp-org">Brookhaven College</div>
+              </div>
+              <span class="exp-date">01/2013 &ndash; 12/2013</span>
+            </article>
+          </div>
+
+          <aside class="study-abroad-card">
+            <h3>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+              Faculty Lead for Study Abroad Programs
+            </h3>
+            <ul class="study-abroad-list">
+              <li>
+                <span class="program-title">Urban Environments &amp; Culture in Japan</span>
+                <span class="program-date">May 2019</span>
+              </li>
+              <li>
+                <span class="program-title">Japan Humanities: Tradition, Culture &amp; Urban Life</span>
+                <span class="program-date">May 2026</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="content-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Academic Background</div>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card">
+            <div class="edu-header">
+              <span class="edu-degree-badge">Ph.D.</span>
+              <h3>Information Science and System Engineering</h3>
+            </div>
+            <div class="edu-school">Tokushima University, Japan</div>
+          </article>
+
+          <article class="edu-card">
+            <div class="edu-header">
+              <span class="edu-degree-badge">M.A.</span>
+              <h3>Humanities</h3>
+            </div>
+            <div class="edu-school">Hiroshima University, Japan</div>
+          </article>
+
+          <article class="edu-card">
+            <div class="edu-header">
+              <span class="edu-degree-badge">B.A.</span>
+              <h3>Japanese Literature</h3>
+            </div>
+            <div class="edu-school">Beijing Language and Culture University, China</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional Publications -->
+    <section id="publications" class="content-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Research &amp; Scholarship</div>
+          <h2 class="section-title">Professional Publications</h2>
+        </div>
+
+        <div class="pub-filters" role="tablist" aria-label="Filter publications by category">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (20)</button>
+          <button class="filter-btn" data-filter="theses" role="tab" aria-selected="false">Theses (2)</button>
+          <button class="filter-btn" data-filter="chapters" role="tab" aria-selected="false">Book Chapters (1)</button>
+          <button class="filter-btn" data-filter="journals" role="tab" aria-selected="false">Journals (6)</button>
+          <button class="filter-btn" data-filter="conferences" role="tab" aria-selected="false">International Conferences (8)</button>
+          <button class="filter-btn" data-filter="other" role="tab" aria-selected="false">Other (3)</button>
+        </div>
+
+        <!-- Theses -->
+        <div class="pub-group" data-category="theses">
+          <h3 class="pub-group-title">Theses <span class="pub-count">2</span></h3>
+          <ol class="pub-list">
+            <li class="pub-item">
+              <span class="pub-num">1.</span>
+              <div><span class="pub-author-self">Jiajun Yan</span>, <span class="pub-title">&ldquo;Chinese Semantic Dependency Analysis and Its Applications,&rdquo;</span> Ph.D. Thesis, The University of Tokushima, Sep. 2007.</div>
+            </li>
+            <li class="pub-item">
+              <span class="pub-num">2.</span>
+              <div><span class="pub-author-self">Jiajun Yan</span>, <span class="pub-title">&ldquo;Liang Qichao and New Nouns (in Japanese),&rdquo;</span> M.A. Thesis, Hiroshima University, Mar. 2003.</div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Book Chapters -->
+        <div class="pub-group" data-category="chapters">
+          <h3 class="pub-group-title">Book Chapters <span class="pub-count">1</span></h3>
+          <ol class="pub-list">
+            <li class="pub-item">
+              <span class="pub-num">3.</span>
+              <div><span class="pub-author-self">Jiajun Yan</span>, David B. Bracewell, <span class="pub-title">&ldquo;Chinese Semantic Dependency Analysis,&rdquo;</span> In: Data Management in the Semantic Web, Nova Science Publishers, Inc. chapter. 12, pp. 279-295. 2011.</div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Journals -->
+        <div class="pub-group" data-category="journals">
+          <h3 class="pub-group-title">Journals <span class="pub-count">6</span></h3>
+          <ol class="pub-list">
+            <li class="pub-item">
+              <span class="pub-num">4.</span>
+              <div><span class="pub-author-self">Jiajun Yan</span>, David B. Bracewell, Fuji Ren, and Shingo Kuroiwa, <span class="pub-title">&ldquo;Integration of Multiple Classifiers for Chinese Semantic Dependency Analysis,&rdquo;</span> Electronic Notes in Theoretical Computer Science (ENTCS), vol. 225, pp. 457-468, Jan. 2009.</div>
+            </li>
+            <li class="pub-item">
+              <span class="pub-num">5.</span>
+              <div>David B. Bracewell, <span class="pub-author-self">Jiajun Yan</span>, Fuji Ren, and Shingo Kuroiwa, <span class="pub-title">&ldquo;Category Classification and Topic Discovery of Japanese and English News Articles,&rdquo;</span> Electronic Notes in Theoretical Computer Science (ENTCS), vol. 225, pp. 51-65, Jan. 2009.</div>
+            </li>
+            <li class="pub-item">
+              <span class="pub-num">6.</span>
+              <div>David B. Bracewell, <span class="pub-author-self">Jiajun Yan</span> and Fuji Ren, <span class="pub-title">&ldquo;Single Document Keyword Extraction for Internet News Articles,&rdquo;</span> International Journal of Innovative Computing Information and Control (IJICIC), vol. 4, no. 4, pp. 905-913, April 2008.</div>
+            </li>
+            <li class="pub-item">
+              <span class="pub-num">7.</span>
+              <div><span class="pub-author-self">Jiajun Yan</span>, David B. Bracewell, Fuji Ren, and Shingo Kuroiwa, <span class="pub-title">&ldquo;The Creation of a Chinese Emotion Ontology Based on HowNet,&rdquo;</span> Engineering Letters, vol. 16, no. 1, pp. 166-171, Feb 2008.</div>
+            </li>
+            <li class="pub-item">
+              <span class="pub-num">8.</span>
+              <div><span class="pub-author-self">Jiajun Yan</span>, David B. Bracewell, Fuji Ren, and Shingo Kuroiwa, <span class="pub-title">&ldquo;Chinese Semantic Dependency Analysis: Construction of a Treebank and Its Use in Classification,&rdquo;</span> ACM Transactions on Speech and Language Processing (TSLP), vol. 4, no. 2, May 2007.</div>
+            </li>
+            <li class="pub-item">
+              <span class="pub-num">9.</span>
+              <div><span class="pub-author-self">Jiajun Yan</span>, David B. Bracewell, Fuji Ren, and Shingo Kuroiwa, <span class="pub-title">&ldquo;An Integrated System for Semantic Analysis of Chinese,&rdquo;</span> WSEAS Transactions on Computers, vol. 5, no. 9, pp. 1886-1892, 2006.</div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- International Conferences -->
+        <div class="pub-group" data-category="conferences">
+          <h3 class="pub-group-title">International Conferences <span class="pub-count">8</span></h3>
+          <ol class="pub-list">
+            <li class="pub-item">
+              <span class="pub-num">10.</span>
+              <div>David B. Bracewell, Marc T. Tomlinson, Mary Brunson, Jesse Plymale, <span class="pub-author-self">Jiajun Bracewell</span>, and Daniel Boerger, <span class="pub-title">&ldquo;Annotation of Adversarial and Collegial Social Actions in Discourse,&rdquo;</span> in Proceedings of the 6th Language Annotation Workshop (LAW VI) in conjunction with ACL-2012, Jeju, Republic of Korea, pp. 184-192, Jul, 2012.</div>
+            </li>
+            <li class="pub-item">
+              <span class="pub-num">11.</span>
+              <div><span class="pub-author-self">Jiajun Yan</span>, David B. Bracewell, Fuji Ren, and Shingo Kuroiwa, <span class="pub-title">&ldquo;Semi-Automatic Construction of an Emotion Ontology Using HowNet,&rdquo;</span> in the 2007 International Conference on Artificial Intelligence and Pattern Recognition (AIPR-07), FL, USA, pp. 17-21, 2007.</div>
+            </li>
+            <li class="pub-item">
+              <span class="pub-num">12.</span>
+              <div><span class="pub-author-self">Jiajun Yan</span>, David B. Bracewell, Fuji Ren, and Shingo Kuroiwa, <span class="pub-title">&ldquo;Chinese Semantic Dependency Analysis and Its Applications,&rdquo;</span> in Proceedings of 2006 International Symposium on Artificial Intelligence and Affective Computing (AIAC-06), Tokushima, Japan, Nov. 2006.</div>
+            </li>
+            <li class="pub-item">
+              <span class="pub-num">13.</span>
+              <div><span class="pub-author-self">Jiajun Yan</span>, David B. Bracewell, Fuji Ren, and Shingo Kuroiwa, <span class="pub-title">&ldquo;A Machine Learning Approach to Determine Semantic Dependency Structure in Chinese,&rdquo;</span> in Proceedings of the 19th International FLAIRS Conference (FLAIRS 2006), FL, USA, pp. 782-786, 2006.</div>
+            </li>
+            <li class="pub-item">
+              <span class="pub-num">14.</span>
+              <div><span class="pub-author-self">Jiajun Yan</span>, David B. Bracewell, Fuji Ren, and Shingo Kuroiwa, <span class="pub-title">&ldquo;A Semantic Analyzer for Aiding Emotion Recognition in Chinese,&rdquo;</span> in Proceedings of the 2006 International Conference on Intelligent Computing (ICIC 2006), Kunming, China, pp. 893-901, 2006.</div>
+            </li>
+            <li class="pub-item">
+              <span class="pub-num">15.</span>
+              <div><span class="pub-author-self">Jiajun Yan</span>, David B. Bracewell, Fuji Ren, and Shingo Kuroiwa, <span class="pub-title">&ldquo;Maximum Entropy Based Semantic Analysis of Chinese,&rdquo;</span> in Proceedings of Information-MFCSIT 2006, Cork, Ireland, pp. 416-419, 2006.</div>
+            </li>
+            <li class="pub-item">
+              <span class="pub-num">16.</span>
+              <div><span class="pub-author-self">Jiajun Yan</span>, David B. Bracewell, Fuji Ren, and Shingo Kuroiwa, <span class="pub-title">&ldquo;SEEN: A Semantic Dependency Analyzer for Chinese,&rdquo;</span> in Proceedings of the 10th WSEAS Multiconference on Computers, 2006.</div>
+            </li>
+            <li class="pub-item">
+              <span class="pub-num">17.</span>
+              <div><span class="pub-author-self">Jiajun Yan</span>, David B. Bracewell, Fuji Ren, and Shingo Kuroiwa, <span class="pub-title">&ldquo;Automatically Determining Semantic Relations in Chinese Sentences,&rdquo;</span> in Proceedings of the 2005 IEEE International Conference on Natural Language Processing and Knowledge Engineering (IEEE NLP-KE 2005), Wuhan, China, pp. 262-267, Nov. 2005.</div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Other -->
+        <div class="pub-group" data-category="other">
+          <h3 class="pub-group-title">Other <span class="pub-count">3</span></h3>
+          <ol class="pub-list">
+            <li class="pub-item">
+              <span class="pub-num">18.</span>
+              <div><span class="pub-author-self">Jiajun Yan</span>, David B. Bracewell, Fuji Ren, and Shingo Kuroiwa, <span class="pub-title">&ldquo;Automatically Determining Semantic Structure in Chinese Sentences,&rdquo;</span> tech. rep., IPSJ SIG NL-170-11, Okayama, Japan, Nov. 2005.</div>
+            </li>
+            <li class="pub-item">
+              <span class="pub-num">19.</span>
+              <div><span class="pub-author-self">Jiajun Yan</span>, David B. Bracewell, Fuji Ren, and Shingo Kuroiwa, <span class="pub-title">&ldquo;Automatically Annotating Semantic Dependency Structure for Chinese Sentences,&rdquo;</span> in Proceedings of the 2005 Shikoku-section Joint Convention of the Institutes of Electrical and related Engineers (2005 SJCIEE), Takamatsu, Japan, Sep. 2005.</div>
+            </li>
+            <li class="pub-item">
+              <span class="pub-num">20.</span>
+              <div><span class="pub-author-self">Jiajun Yan</span>, Peilin Jiang, Fuji Ren, and Shingo Kuroiwa, <span class="pub-title">&ldquo;Semantic Analysis Using Compound Rules (in Japanese),&rdquo;</span> in the 11th Language Processing Annual Conference, Kagawa, Japan, Mar. 2005.</div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; 2026 Jiajun Bracewell, Ph.D.</div>
+      <div>
+        <a href="#home">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile navigation toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const siteNav = document.getElementById('siteNav');
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = siteNav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    siteNav.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        siteNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Publication category filter
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const pubGroups = document.querySelectorAll('.pub-group');
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const selected = btn.dataset.filter;
+
+        filterButtons.forEach((b) => {
+          b.classList.toggle('active', b === btn);
+          b.setAttribute('aria-selected', String(b === btn));
+        });
+
+        pubGroups.forEach((group) => {
+          const match = selected === 'all' || group.dataset.category === selected;
+          group.classList.toggle('hidden', !match);
+        });
+      });
+    });
+  </script>
 </body>
 </html>
